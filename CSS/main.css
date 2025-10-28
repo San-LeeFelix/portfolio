@@ -1,0 +1,300 @@
+body {
+    background-color: darkslategray;
+}
+:root{
+    --color-1: #0f1016;
+    --text-color: #f0f0f0;
+    --accent-color: #ffffff;
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+html{
+    min-height: 455px;
+    font-size: 12pt;
+    font-family: Arial, Helvetica, sans-serif;
+}
+nav{
+    height: 60px;
+    background-color: var(--color-1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.links-container{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+a{
+    height: 100%;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: var(--text-color);
+    transition: 700ms;
+}
+nav a:hover{
+    background-color: var(--accent-color);
+    color: var(--color-1);
+    transition: 250ms;
+}
+nav .home-link{
+    margin-right: auto;
+}
+nav svg{
+    fill: var(--accent-color);
+}
+nav svg:hover {
+    cursor: pointer;
+}
+#sidebar-active{
+    display: none;
+}
+.open-sidebar-button, .close-sidebar-button{
+    display: none;
+}
+
+img {
+    border-radius: 25px;
+}
+
+@media(max-width: 1980px){
+    .links-container{
+        flex-direction: column;
+        align-items: flex-start;
+
+        position: fixed;
+        top: 0;
+        right: -100%;
+        z-index: 10;
+        width: 300px;
+
+        background-color: var(--color-1);
+        box-shadow: -5px 0 5px rgba(0, 0, 0, 0.25);
+        transition: 0.75s ease-out;
+    }
+    nav a{
+        box-sizing: border-box;
+        height: auto;
+        width: 100%;
+        padding: 20px 30px;
+        justify-content: space-between;
+    }
+    .open-sidebar-button, .close-sidebar-button{
+        padding: 20px;
+        display: block;
+    }
+    #sidebar-active:checked ~ .links-container{
+        right: 0;
+    }
+    #sidebar-active:checked ~ #overlay{
+        height: 100%;
+        width: 100%;
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: 9;
+    }
+}
+
+.site-name {
+    background-color: var(--color-1);
+    display: flex;
+    justify-content: left;
+    font-size: 50px;
+    color: var(--accent-color);
+    font-weight: bolder;
+    margin-left: 15px;
+}
+.main-text {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    font-size: 160%;
+    color: var(--text-color);
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+#index-h1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 200%;
+    color: var(--text-color);
+    margin-top: 8rem;
+    gap: 50px;
+    margin-bottom: -170px
+}
+table, th, td{border: 2px solid black;
+    font-size: 150%;
+    color: var(--text-color);
+}
+.center {display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 150px;}
+
+.first-between {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--text-color);
+    font-size: 300%;
+    font-weight: bold;
+    margin-bottom: 5%;
+    gap: 5px;
+
+}
+.between {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--text-color);
+    font-size: 300%;
+    font-weight: bold;
+    margin-bottom: 5%;
+    margin-top: 5%;
+}
+
+main {
+    display: flex;
+    align-items: center;
+    justify-self: center;
+    flex-wrap: wrap;
+    padding: 40px;
+    width:fit-content;
+    color: white;
+    font-size: large;
+    margin-left: 10px;
+    gap: 100px;
+}
+main a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px;
+    text-decoration: none;
+    color: black;
+    background-color: White;
+    transition: 300ms;
+}
+main a:hover {
+    background-color: var(--color-1);
+    color: white;
+    transition: 100ms;
+}
+.buttons {
+    margin: auto 0;
+    text-decoration: none;
+    background-color: black;
+    color: white;
+    width: 120px;
+    padding: 10px;
+    border-radius: 12px;
+    transition: 100ms;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+}
+
+
+.projecten {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    box-shadow: 7px 7px 14px rgba(0, 0, 0, 0.4);
+    border: 5px solid #625c5c;
+}
+
+.text-gap{
+    gap: 12px;
+}
+
+.interview {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 37px;
+    font-weight: bolder;
+    color: var(--text-color);
+    margin-bottom: 15px;
+    margin-top: 15px;
+}
+
+.margin-interview {
+    margin-top: 15px;
+}
+
+.secondtext {
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    margin-right: 5px;
+    font-size: 200%;
+    color: var(--text-color);
+    text-shadow: 0 0 5px #ff005e, 0 0 10px #ff005e, 0 0 20px #ff005e, 0 0 40px #ff005e, 0 0 80px #ff005e;
+    animation: glow 5s infinite alternate;
+}
+
+@keyframes glow {
+    0% {
+        text-shadow: 0 0 5px var(--text-color), 0 0 10px var(--text-color), 0 0 20px var(--text-color), 0 0 40px var(--text-color), 0 0 80px var(--text-color);
+    }
+    100% {
+        text-shadow: 0 0 10px var(--color-1), 0 0 20px var(--color-1), 0 0 40px var(--color-1), 0 0 80px var(--color-1), 0 0 160px var(--color-1);
+    }
+}
+
+#clicked {
+    color: black;
+    background-color: var(--accent-color);
+}
+
+#short-motive {
+    font-size: 20px;
+    margin-top: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--text-color);
+    flex-direction: column;
+}
+
+footer {
+    display: flex;
+    justify-content: space-around;
+    background-color: var(--color-1);
+    color: var(--text-color);
+    position:fixed;
+    bottom:0;
+    left:0;
+    right:0;
+    height:30px;
+}
+footer a {
+    color: var(--text-color);
+}
+
+footer p {
+    font-size: 19px;
+}
+
+h1  {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 200%;
+    color: var(--text-color);
+    margin-top: 8rem;
+    margin-bottom: 30px;
+}
