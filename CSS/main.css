@@ -137,10 +137,12 @@ table, th, td{border: 2px solid black;
     font-size: 150%;
     color: var(--text-color);
 }
-.center {display: flex;
+.center {
+    display: flex;
     justify-content: center;
     align-items: center;
-    gap: 150px;}
+    gap: 150px;
+}
 
 .first-between {
     display: flex;
@@ -297,4 +299,8 @@ h1  {
     color: var(--text-color);
     margin-top: 8rem;
     margin-bottom: 30px;
+}
+
+#transparent {
+    color: darkslategray;
 }
