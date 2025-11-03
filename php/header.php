@@ -3,8 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Document</title>
+    <title>Felix Portfolio</title>
     <link rel="stylesheet" href="CSS/main.css">
+    <link rel="icon" href="photo's/T3XLow.png">
 </head>
 <body>
 <nav>

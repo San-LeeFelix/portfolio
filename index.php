@@ -1,12 +1,12 @@
 <?php include 'php/header.php'; ?>
-<a href="index.php" class="home-link" id="clicked">Home</a>
-<a href="about-me.php">About me</a>
-<a href="skills.php">Skills</a>
+<a href="index.php" class="home-link">Home</a>
+<a href="about-me.php" >About me</a>
+<a href="skills.php" id="clicked">Skills</a>
 <a href="contacts.php">Contacts</a>
 <a href="project.php">Projects</a>
 </div>
-
 </nav>
+
 <h1 id="index-h1">
     <img src="photo's/mijzelf.jpg" alt="" width="200px">Issam ShengLi San-Lee Felix Serghini-Chui
 </h1>

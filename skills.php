@@ -6,8 +6,11 @@
     <a href="project.php">Projects</a>
     </div>
     </nav>
-
-<h1 class="first-between">Language, Programming language</h1>
+    <main>
+        <a href="about-me.php" class="buttons">about me</a>
+        <a href="contacts.php" class="buttons">contacts</a>
+    </main>
+    <h1 class="first-between">Language, Programming language</h1>
 <div class="center">
     <table width="15px;">
         <tr>

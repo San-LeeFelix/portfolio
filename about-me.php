@@ -1,11 +1,12 @@
 <?php include 'php/header.php'; ?>
 <a href="index.php" class="home-link">Home</a>
-<a href="about-me.php" id="clicked">About me</a>
-<a href="skills.php">Skills</a>
+<a href="about-me.php" >About me</a>
+<a href="skills.php" id="clicked">Skills</a>
 <a href="contacts.php">Contacts</a>
 <a href="project.php">Projects</a>
 </div>
 </nav>
+
 <h1>
     ABOUT ME
 </h1>
@@ -19,7 +20,10 @@
     <p>I do also football, basketball, skateboarding, inlines, bowling and golfing </p>
 </div>
 <main>
+
     <a href="index.php" class="buttons">home</a>
     <a href="skills.php" class="buttons">skills</a>
+
 </main>
+
 <?php include 'php/footer.php'; ?>
