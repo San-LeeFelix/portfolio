@@ -11,7 +11,7 @@
     <p>To connect me further I am available at</p>
         <p> +31 6 86134431</p>
     <p><a href="mailto:9015972@student.zadkine.nl">9015972@student.zadkine.nl</a></p>
-    <p>github:San-leefelix<a href="https://github.com/san-leefelix" target="_blank" ><img class="github"src="Foto's/GitHub-logo.png" alt=""></a></p>
+    <p><a href="https://github.com/san-leefelix" target="_blank" >github:San-leefelix</a></p>
     </div>
 
     <main>
